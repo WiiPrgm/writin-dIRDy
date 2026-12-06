@@ -8,7 +8,7 @@ Every folder contains 2-3 thing:
 
 Each folder's contents are known to generate an exploit that works on an NDEV running the stated menu version. Can be used for validating and debugging if needed.
 
-Savezelda loader.bin is only included if the exploit requires it. Some versions of Writin Dirdy needed a modified loader due to changes in how things gets shuffled around in ram.
+Savezelda loader.bin is only included if the exploit requires it. Some versions of Writin Dirdy needed the savezelda loader due to changes in how things gets shuffled around in ram.
 
 Place the python script for your menu version, the savezelda loader.bin, and your homebrew elf in a folder. Check the python script for your version of the exploit for proper command syntax. A 128mb SD card image will be created.
 
