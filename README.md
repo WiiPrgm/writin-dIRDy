@@ -1,12 +1,14 @@
 # writin-dIRDy
 This is a homebrew exploit for the Wii Dev Kit menu (known internally as Boot-IRD). Writin Dirdy exploits a bug in the restore function of the Boot-IRD menu.
 
-Every folder contains 3 thing:
+Every folder contains 2-3 thing:
 1. writin dirdy python script
-2. savezelda loader.bin
-3. small elf I used during testing
+2. A small elf I used during testing
+3. (sometimes) savezelda loader.bin
 
 Each folder's contents are known to generate an exploit that works on an NDEV running the stated menu version. Can be used for validating and debugging if needed.
+
+Savezelda loader.bin is only included if the exploit requires it. Some versions of Writin Dirdy needed a modified loader due to changes in how things gets shuffled around in ram.
 
 Place the python script for your menu version, the savezelda loader.bin, and your homebrew elf in a folder. Check the python script for your version of the exploit for proper command syntax. A 128mb SD card image will be created.
 
