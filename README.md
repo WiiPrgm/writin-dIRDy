@@ -1,6 +1,8 @@
 # writin-dIRDy
 This is a homebrew exploit for the Wii Dev Kit menu (known internally as Boot-IRD). Writin Dirdy exploits a bug in the restore function of the Boot-IRD menu.
 
+It's best to use a normal (<2GB) SD card for this. Later menu versions support SDHC, but earlier menus can't read SDHC cards and the exploit will not work with them.
+
 Every folder contains 2-3 thing:
 1. writin dirdy python script
 2. A small elf I used during testing
